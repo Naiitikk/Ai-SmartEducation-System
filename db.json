@@ -1,0 +1,922 @@
+{
+  "users": {
+    "user-naitik": {
+      "id": "user-naitik",
+      "name": "Naitik Singh",
+      "role": "student",
+      "email": "naitik@educloud.dev",
+      "avatar": "🧑‍💻",
+      "bio": "Passionate about learning and technology.",
+      "gpa": "8.6",
+      "joined": "Feb 2025"
+    },
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": {
+      "id": "user-b0189019-bcd0-4f2c-80a9-486429360fe9",
+      "name": "Naitikkk .",
+      "role": "student",
+      "email": "naitiks170@gmail.com",
+      "avatar": "🧑‍💻",
+      "bio": "",
+      "gpa": "8.0",
+      "joined": "Feb 2026"
+    },
+    "user-demo": {
+      "id": "user-demo",
+      "name": "Demo Student",
+      "role": "student",
+      "email": "demo@educloud.dev",
+      "avatar": "🎓",
+      "bio": "EduCloud demo account.",
+      "gpa": "7.5",
+      "joined": "Mar 2025"
+    },
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": {
+      "id": "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa",
+      "name": "naitiks170",
+      "role": "student",
+      "email": "naitiks170@gmail.com",
+      "avatar": "🧑‍💻",
+      "bio": "",
+      "gpa": "8.0",
+      "joined": "Feb 2026"
+    }
+  },
+  "todos": {
+    "user-naitik": [
+      {
+        "id": "d0e96cb3-669d-4f24-b111-8b0a54308430",
+        "text": "Complete JavaScript async/await exercises",
+        "priority": "high",
+        "category": "Study",
+        "done": false,
+        "dueDate": "2026-02-21"
+      },
+      {
+        "id": "d3a607ad-d5c4-44b1-8023-acd417bbc5e8",
+        "text": "Submit ML project proposal",
+        "priority": "high",
+        "category": "Assignment",
+        "done": false,
+        "dueDate": "2026-02-22"
+      },
+      {
+        "id": "a4dab838-335f-466b-99ce-b5318e74abdd",
+        "text": "Review Data Structures notes",
+        "priority": "medium",
+        "category": "Study",
+        "done": true,
+        "dueDate": "2026-02-20"
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "40c5c0ae-ad71-4275-be48-539beea8e4a2",
+        "text": "Complete JavaScript async/await exercises",
+        "priority": "high",
+        "category": "Study",
+        "done": false,
+        "dueDate": "2026-02-21"
+      },
+      {
+        "id": "30613af9-d516-4e55-b9a2-727401c9dad6",
+        "text": "Submit ML project proposal",
+        "priority": "high",
+        "category": "Assignment",
+        "done": false,
+        "dueDate": "2026-02-22"
+      },
+      {
+        "id": "b9967086-25ae-4406-a861-a058fc9db0b5",
+        "text": "Review Data Structures notes",
+        "priority": "medium",
+        "category": "Study",
+        "done": true,
+        "dueDate": "2026-02-20"
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "8c24bf5e-cb2e-47ec-a825-b82f0bbcb40b",
+        "text": "Complete JavaScript async/await exercises",
+        "priority": "high",
+        "category": "Study",
+        "done": false,
+        "dueDate": "2026-02-21"
+      },
+      {
+        "id": "f2ba06a0-08d0-4332-a526-bafcf1f5f5a9",
+        "text": "Submit ML project proposal",
+        "priority": "high",
+        "category": "Assignment",
+        "done": false,
+        "dueDate": "2026-02-22"
+      },
+      {
+        "id": "76a846b3-4654-42bd-a29b-eb19fe9a7cd3",
+        "text": "Review Data Structures notes",
+        "priority": "medium",
+        "category": "Study",
+        "done": true,
+        "dueDate": "2026-02-20"
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "963356f7-539e-4cf0-987f-01c8fc84baec",
+        "text": "Complete JavaScript async/await exercises",
+        "priority": "high",
+        "category": "Study",
+        "done": false,
+        "dueDate": "2026-02-21"
+      },
+      {
+        "id": "b4e20b89-95b7-4678-be1c-a54b0a1d50fa",
+        "text": "Submit ML project proposal",
+        "priority": "high",
+        "category": "Assignment",
+        "done": false,
+        "dueDate": "2026-02-22"
+      },
+      {
+        "id": "33a1e7eb-fdc8-49a6-8aac-418e2c47347b",
+        "text": "Review Data Structures notes",
+        "priority": "medium",
+        "category": "Study",
+        "done": true,
+        "dueDate": "2026-02-20"
+      }
+    ]
+  },
+  "timetable": {
+    "user-naitik": [
+      {
+        "id": "8d1598ca-d8a0-4b41-89e4-96a344243558",
+        "subject": "Machine Learning",
+        "day": "Mon",
+        "time": "09:00",
+        "duration": 60,
+        "teacher": "Dr. Sharma",
+        "room": "Lab 3",
+        "color": "from-indigo-500 to-purple-600"
+      },
+      {
+        "id": "9d35c71c-ede7-470c-b485-e6737054a9e7",
+        "subject": "Data Structures",
+        "day": "Tue",
+        "time": "11:00",
+        "duration": 90,
+        "teacher": "Prof. Mehta",
+        "room": "Room 201",
+        "color": "from-sky-500 to-cyan-600"
+      },
+      {
+        "id": "4b256802-af3d-440b-831e-c96d161f839f",
+        "subject": "Web Development",
+        "day": "Wed",
+        "time": "14:00",
+        "duration": 60,
+        "teacher": "Ms. Kapoor",
+        "room": "Lab 1",
+        "color": "from-emerald-500 to-teal-600"
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "76992cb4-0bcf-4bef-b48f-92e52d415a14",
+        "subject": "Machine Learning",
+        "day": "Mon",
+        "time": "09:00",
+        "duration": 60,
+        "teacher": "Dr. Sharma",
+        "room": "Lab 3",
+        "color": "from-indigo-500 to-purple-600"
+      },
+      {
+        "id": "464dd6e5-9267-4988-bf91-9463df7325cd",
+        "subject": "Data Structures",
+        "day": "Tue",
+        "time": "11:00",
+        "duration": 90,
+        "teacher": "Prof. Mehta",
+        "room": "Room 201",
+        "color": "from-sky-500 to-cyan-600"
+      },
+      {
+        "id": "75de7dad-0035-48e2-b768-2780092208d1",
+        "subject": "Web Development",
+        "day": "Wed",
+        "time": "14:00",
+        "duration": 60,
+        "teacher": "Ms. Kapoor",
+        "room": "Lab 1",
+        "color": "from-emerald-500 to-teal-600"
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "c9b00e5f-fd14-4fcc-be79-c1f7958fe5e4",
+        "subject": "Machine Learning",
+        "day": "Mon",
+        "time": "09:00",
+        "duration": 60,
+        "teacher": "Dr. Sharma",
+        "room": "Lab 3",
+        "color": "from-indigo-500 to-purple-600"
+      },
+      {
+        "id": "50c1d2b3-52da-4acb-b905-a466ba02e3b1",
+        "subject": "Data Structures",
+        "day": "Tue",
+        "time": "11:00",
+        "duration": 90,
+        "teacher": "Prof. Mehta",
+        "room": "Room 201",
+        "color": "from-sky-500 to-cyan-600"
+      },
+      {
+        "id": "c91f5408-02e7-48f0-9f3c-0846a82f83bb",
+        "subject": "Web Development",
+        "day": "Wed",
+        "time": "14:00",
+        "duration": 60,
+        "teacher": "Ms. Kapoor",
+        "room": "Lab 1",
+        "color": "from-emerald-500 to-teal-600"
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "38ab97b6-e9e5-469e-8398-da7c75afecb0",
+        "subject": "Machine Learning",
+        "day": "Mon",
+        "time": "09:00",
+        "duration": 60,
+        "teacher": "Dr. Sharma",
+        "room": "Lab 3",
+        "color": "from-indigo-500 to-purple-600"
+      },
+      {
+        "id": "e6a8b543-627e-4e46-a291-5ac686bb1fa7",
+        "subject": "Data Structures",
+        "day": "Tue",
+        "time": "11:00",
+        "duration": 90,
+        "teacher": "Prof. Mehta",
+        "room": "Room 201",
+        "color": "from-sky-500 to-cyan-600"
+      },
+      {
+        "id": "1ab006c8-7771-45bf-a04b-8c345bed7219",
+        "subject": "Web Development",
+        "day": "Wed",
+        "time": "14:00",
+        "duration": 60,
+        "teacher": "Ms. Kapoor",
+        "room": "Lab 1",
+        "color": "from-emerald-500 to-teal-600"
+      }
+    ]
+  },
+  "materials": {
+    "user-naitik": [
+      {
+        "id": "f67d4f00-2166-4e9a-b8a9-c70878f82022",
+        "title": "ML Notes — Chapter 5",
+        "type": "document",
+        "subject": "Machine Learning",
+        "desc": "Neural networks fundamentals",
+        "tags": [
+          "ml",
+          "neural"
+        ],
+        "url": "#",
+        "starred": true
+      },
+      {
+        "id": "435c8b68-0dee-41eb-b7b3-b617d10bcb2f",
+        "title": "React Hooks Tutorial",
+        "type": "video",
+        "subject": "Web Development",
+        "desc": "Complete hooks guide",
+        "tags": [
+          "react",
+          "hooks"
+        ],
+        "url": "#",
+        "starred": false
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "37c36d41-49a9-4359-8100-b21369b739a3",
+        "title": "ML Notes — Chapter 5",
+        "type": "document",
+        "subject": "Machine Learning",
+        "desc": "Neural networks fundamentals",
+        "tags": [
+          "ml",
+          "neural"
+        ],
+        "url": "#",
+        "starred": true
+      },
+      {
+        "id": "50fa4b6f-9d0b-494b-af21-38d92758a42e",
+        "title": "React Hooks Tutorial",
+        "type": "video",
+        "subject": "Web Development",
+        "desc": "Complete hooks guide",
+        "tags": [
+          "react",
+          "hooks"
+        ],
+        "url": "#",
+        "starred": false
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "cba52727-168a-4e31-868e-bf601efbcae2",
+        "title": "ML Notes — Chapter 5",
+        "type": "document",
+        "subject": "Machine Learning",
+        "desc": "Neural networks fundamentals",
+        "tags": [
+          "ml",
+          "neural"
+        ],
+        "url": "#",
+        "starred": true
+      },
+      {
+        "id": "ab8256b1-4091-4a87-a8be-7a51c84a1ece",
+        "title": "React Hooks Tutorial",
+        "type": "video",
+        "subject": "Web Development",
+        "desc": "Complete hooks guide",
+        "tags": [
+          "react",
+          "hooks"
+        ],
+        "url": "#",
+        "starred": false
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "eba498b6-ef8f-4ab8-8b21-ecd79638e19a",
+        "title": "ML Notes — Chapter 5",
+        "type": "document",
+        "subject": "Machine Learning",
+        "desc": "Neural networks fundamentals",
+        "tags": [
+          "ml",
+          "neural"
+        ],
+        "url": "#",
+        "starred": true
+      },
+      {
+        "id": "202283e8-aa36-457d-b3be-69e117d78111",
+        "title": "React Hooks Tutorial",
+        "type": "video",
+        "subject": "Web Development",
+        "desc": "Complete hooks guide",
+        "tags": [
+          "react",
+          "hooks"
+        ],
+        "url": "#",
+        "starred": false
+      }
+    ]
+  },
+  "alarms": {
+    "user-naitik": [
+      {
+        "id": "2f6bfd56-32f7-4d46-8294-dc820f634e5a",
+        "label": "Morning Study Session",
+        "time": "07:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "sound": "Default Beep",
+        "active": true,
+        "snooze": 5
+      },
+      {
+        "id": "d1466115-33fa-49b2-98a8-e55cffddc996",
+        "label": "Evening Revision",
+        "time": "20:00",
+        "days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "sound": "Gentle Bell",
+        "active": false,
+        "snooze": 10
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "b3c86cb6-1f0f-47b5-8924-03457893231d",
+        "label": "Morning Study Session",
+        "time": "07:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "sound": "Default Beep",
+        "active": true,
+        "snooze": 5
+      },
+      {
+        "id": "4ac0b54a-23a2-4239-b5cb-fe43be6cdc1d",
+        "label": "Evening Revision",
+        "time": "20:00",
+        "days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "sound": "Gentle Bell",
+        "active": false,
+        "snooze": 10
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "68fea5d3-36ab-4582-8100-aedd3a0c2344",
+        "label": "Morning Study Session",
+        "time": "07:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "sound": "Default Beep",
+        "active": true,
+        "snooze": 5
+      },
+      {
+        "id": "bea59774-31c5-4364-8b72-1bbe7ba07b44",
+        "label": "Evening Revision",
+        "time": "20:00",
+        "days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "sound": "Gentle Bell",
+        "active": false,
+        "snooze": 10
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "33c2c6a3-2199-42c4-b35e-7c982000e095",
+        "label": "Morning Study Session",
+        "time": "07:00",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "sound": "Default Beep",
+        "active": true,
+        "snooze": 5
+      },
+      {
+        "id": "f0d3f99b-ad3b-418f-9c17-a7d367cdd61a",
+        "label": "Evening Revision",
+        "time": "20:00",
+        "days": [
+          "Mon",
+          "Wed",
+          "Fri"
+        ],
+        "sound": "Gentle Bell",
+        "active": false,
+        "snooze": 10
+      }
+    ]
+  },
+  "notifications": {
+    "user-naitik": [
+      {
+        "id": "988c7018-d6ce-407b-b635-8d51bbdc06bc",
+        "type": "achievement",
+        "title": "🏆 Achievement Unlocked!",
+        "body": "You've maintained a 7-day study streak!",
+        "ts": 1771574290423,
+        "read": false
+      },
+      {
+        "id": "51d58489-8795-4d27-93d5-e0a926127bdc",
+        "type": "deadline",
+        "title": "ML Assignment Due",
+        "body": "Your ML Assignment #3 is due in 24 hours.",
+        "ts": 1771577890423,
+        "read": false
+      },
+      {
+        "id": "f17f5066-657e-4199-99d3-54b6bc850ae7",
+        "type": "course",
+        "title": "New Lecture Available",
+        "body": "Deep Learning — Lecture 9: Transformers is live.",
+        "ts": 1771545490423,
+        "read": true
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "32f2de1d-7cc7-4661-bc87-2f3833b2e08e",
+        "type": "achievement",
+        "title": "🏆 Achievement Unlocked!",
+        "body": "You've maintained a 7-day study streak!",
+        "ts": 1771574395013,
+        "read": true
+      },
+      {
+        "id": "3c9515fb-4552-4e24-94bb-9a1e1779687b",
+        "type": "deadline",
+        "title": "ML Assignment Due",
+        "body": "Your ML Assignment #3 is due in 24 hours.",
+        "ts": 1771577995013,
+        "read": false
+      },
+      {
+        "id": "794df681-e45b-4a6c-98e4-a063d90d8440",
+        "type": "course",
+        "title": "New Lecture Available",
+        "body": "Deep Learning — Lecture 9: Transformers is live.",
+        "ts": 1771545595013,
+        "read": true
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "60c4076d-1005-4bf7-ac20-f0516358cc4c",
+        "type": "achievement",
+        "title": "🏆 Achievement Unlocked!",
+        "body": "You've maintained a 7-day study streak!",
+        "ts": 1771575294632,
+        "read": false
+      },
+      {
+        "id": "32a9f36a-6e00-410a-987c-b7b91af815f3",
+        "type": "deadline",
+        "title": "ML Assignment Due",
+        "body": "Your ML Assignment #3 is due in 24 hours.",
+        "ts": 1771578894632,
+        "read": false
+      },
+      {
+        "id": "df0a1f8e-d867-4d35-9973-7b9b9821b54b",
+        "type": "course",
+        "title": "New Lecture Available",
+        "body": "Deep Learning — Lecture 9: Transformers is live.",
+        "ts": 1771546494632,
+        "read": true
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "bcb7d53a-0759-4813-94fb-31ef724dedeb",
+        "type": "achievement",
+        "title": "🏆 Achievement Unlocked!",
+        "body": "You've maintained a 7-day study streak!",
+        "ts": 1771576106202,
+        "read": false
+      },
+      {
+        "id": "0301301a-3763-4636-8936-ef6c420eed58",
+        "type": "deadline",
+        "title": "ML Assignment Due",
+        "body": "Your ML Assignment #3 is due in 24 hours.",
+        "ts": 1771579706202,
+        "read": false
+      },
+      {
+        "id": "d3521415-6c41-4965-b29b-2e2450679320",
+        "type": "course",
+        "title": "New Lecture Available",
+        "body": "Deep Learning — Lecture 9: Transformers is live.",
+        "ts": 1771547306202,
+        "read": true
+      }
+    ]
+  },
+  "chat": {
+    "user-naitik": [
+      {
+        "id": "554f431c-c8cb-434f-9423-d8961db74177",
+        "role": "ai",
+        "text": "Hey! 👋 I'm your AI Mentor. Ask me anything about your studies, learning strategies, or course concepts.",
+        "ts": 1771581485423
+      }
+    ],
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": [
+      {
+        "id": "cd921d5b-7777-458b-bc0e-1c844d751466",
+        "role": "ai",
+        "text": "Hey! 👋 I'm your AI Mentor. Ask me anything about your studies, learning strategies, or course concepts.",
+        "ts": 1771581590014
+      },
+      {
+        "id": "2dc6e915-294d-4288-93e0-de917e65366a",
+        "role": "user",
+        "text": "hi",
+        "ts": 1771581675169
+      },
+      {
+        "id": "08ff5f81-09ad-4ef9-8564-81d782b42544",
+        "role": "ai",
+        "text": "Let's approach this systematically. Start with the basics, build mental models, then connect new knowledge to what you already know. What specifically are you finding challenging?",
+        "ts": 1771581675269
+      },
+      {
+        "id": "d7a41786-03b6-4b1c-acd9-531c6c153343",
+        "role": "user",
+        "text": "maths",
+        "ts": 1771581681281
+      },
+      {
+        "id": "945afb04-f3a2-48f2-a4a8-0f23bc75f29b",
+        "role": "ai",
+        "text": "Remember: mistakes are how we learn. Every error is diagnostic data. Instead of being discouraged, ask 'what does this mistake tell me about my understanding?'",
+        "ts": 1771581681382
+      },
+      {
+        "id": "4010353b-ea8a-4e52-99ce-a3fa2152514b",
+        "role": "user",
+        "text": "hi",
+        "ts": 1771581692043
+      },
+      {
+        "id": "00a57a4f-f03a-45b3-9107-f6d6e5350732",
+        "role": "ai",
+        "text": "Based on your progress, I'd recommend focusing on consistent daily practice over long irregular sessions. Research shows 30 min/day beats 3 hours once a week.",
+        "ts": 1771581692143
+      }
+    ],
+    "user-demo": [
+      {
+        "id": "57a9d758-5e86-40f6-8cda-0cb15d35e80d",
+        "role": "ai",
+        "text": "Hey! 👋 I'm your AI Mentor. Ask me anything about your studies, learning strategies, or course concepts.",
+        "ts": 1771582489633
+      },
+      {
+        "id": "91234f0f-c1db-40ee-9e6f-76d2acc66e91",
+        "role": "user",
+        "text": "explain binary search in simple terms",
+        "ts": 1771582494674
+      },
+      {
+        "id": "a3eb322d-ee9c-46c1-aefa-5c8171dbec21",
+        "role": "ai",
+        "text": "Binary search is a way to find an item in a list quickly. Imagine you have a phonebook and you're looking for a specific name. A simple approach would be to start from the first page and check each name one by one. But that's slow. Binary search is like opening the phonebook in the middle, checking if the name you want is before or after that middle point, and then repeating the process with the half that's relevant.\n\nHere's how it works: you start with a sorted list (like the phonebook, where names are in alphabetical order). You find the middle item and compare it to what you're looking for. If the middle item is the one you want, you're done! If not, you figure out if the item you want is in the first half or the second half of the list. You then repeat this process, dividing the relevant half in two, until you find the item.\n\nFor example, if you're looking for the name \"John\" in a list of 100 names, you first check the 50th name. If \"John\" comes before that name alphabetically, you know it's in the first 50 names. You then check the 25th name, and so on, until you find \"John\". This method is much faster than checking each name one by one, especially for large lists.\n\nBinary search is an efficient algorithm because it reduces the number of items to check by half with each step. This makes it very useful for searching through large datasets quickly. It's a fundamental concept in computer science and is used in many applications, from web searches to database queries.",
+        "ts": 1771582496669
+      }
+    ],
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": [
+      {
+        "id": "8620ac0d-2deb-4866-a54d-030c5ec3151b",
+        "role": "ai",
+        "text": "Hey! 👋 I'm your AI Mentor. Ask me anything about your studies, learning strategies, or course concepts.",
+        "ts": 1771583301203
+      }
+    ]
+  },
+  "progress": {
+    "user-naitik": {
+      "gpa": 8.6,
+      "avgScore": 82,
+      "studyHours": 142,
+      "streak": 7,
+      "weekly": [
+        {
+          "week": "W1",
+          "score": 72
+        },
+        {
+          "week": "W2",
+          "score": 78
+        },
+        {
+          "week": "W3",
+          "score": 75
+        },
+        {
+          "week": "W4",
+          "score": 85
+        },
+        {
+          "week": "W5",
+          "score": 80
+        },
+        {
+          "week": "W6",
+          "score": 88
+        }
+      ],
+      "subjects": [
+        {
+          "name": "Machine Learning",
+          "score": 88
+        },
+        {
+          "name": "Data Structures",
+          "score": 76
+        },
+        {
+          "name": "Web Development",
+          "score": 91
+        },
+        {
+          "name": "System Design",
+          "score": 70
+        },
+        {
+          "name": "Algorithms",
+          "score": 83
+        }
+      ]
+    },
+    "user-b0189019-bcd0-4f2c-80a9-486429360fe9": {
+      "gpa": 8.6,
+      "avgScore": 82,
+      "studyHours": 142,
+      "streak": 7,
+      "weekly": [
+        {
+          "week": "W1",
+          "score": 72
+        },
+        {
+          "week": "W2",
+          "score": 78
+        },
+        {
+          "week": "W3",
+          "score": 75
+        },
+        {
+          "week": "W4",
+          "score": 85
+        },
+        {
+          "week": "W5",
+          "score": 80
+        },
+        {
+          "week": "W6",
+          "score": 88
+        }
+      ],
+      "subjects": [
+        {
+          "name": "Machine Learning",
+          "score": 88
+        },
+        {
+          "name": "Data Structures",
+          "score": 76
+        },
+        {
+          "name": "Web Development",
+          "score": 91
+        },
+        {
+          "name": "System Design",
+          "score": 70
+        },
+        {
+          "name": "Algorithms",
+          "score": 83
+        }
+      ]
+    },
+    "user-demo": {
+      "gpa": 8.6,
+      "avgScore": 82,
+      "studyHours": 142,
+      "streak": 7,
+      "weekly": [
+        {
+          "week": "W1",
+          "score": 72
+        },
+        {
+          "week": "W2",
+          "score": 78
+        },
+        {
+          "week": "W3",
+          "score": 75
+        },
+        {
+          "week": "W4",
+          "score": 85
+        },
+        {
+          "week": "W5",
+          "score": 80
+        },
+        {
+          "week": "W6",
+          "score": 88
+        }
+      ],
+      "subjects": [
+        {
+          "name": "Machine Learning",
+          "score": 88
+        },
+        {
+          "name": "Data Structures",
+          "score": 76
+        },
+        {
+          "name": "Web Development",
+          "score": 91
+        },
+        {
+          "name": "System Design",
+          "score": 70
+        },
+        {
+          "name": "Algorithms",
+          "score": 83
+        }
+      ]
+    },
+    "user-ed92eadc-79bc-4020-aa51-6740cc96bdfa": {
+      "gpa": 8.6,
+      "avgScore": 82,
+      "studyHours": 142,
+      "streak": 7,
+      "weekly": [
+        {
+          "week": "W1",
+          "score": 72
+        },
+        {
+          "week": "W2",
+          "score": 78
+        },
+        {
+          "week": "W3",
+          "score": 75
+        },
+        {
+          "week": "W4",
+          "score": 85
+        },
+        {
+          "week": "W5",
+          "score": 80
+        },
+        {
+          "week": "W6",
+          "score": 88
+        }
+      ],
+      "subjects": [
+        {
+          "name": "Machine Learning",
+          "score": 88
+        },
+        {
+          "name": "Data Structures",
+          "score": 76
+        },
+        {
+          "name": "Web Development",
+          "score": 91
+        },
+        {
+          "name": "System Design",
+          "score": 70
+        },
+        {
+          "name": "Algorithms",
+          "score": 83
+        }
+      ]
+    }
+  }
+}
